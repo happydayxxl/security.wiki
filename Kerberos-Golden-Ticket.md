@@ -1,0 +1,33 @@
+What is the topic about?
+
+Kerberos Authentication protocol is used to authenticate user on the active directory. 
+
+With Kerberos, users never directly authenticate themselves to the various services they need to use, such as file servers. Instead, the Kerberos Key Distribution Center (KDC) functions as a trusted third-party authentication service. Every domain controller in an Active Directory domain runs a KDC service.
+
+Specifically, when a user authenticates, the KDC issues a ticket granting ticket (TGT), which includes a unique session key and a timestamp that specifies how long that session is valid (normally 8 or 10 hours). When the user needs access to resources, they don’t have to re-authenticate; their client machine simply sends the TGT along to prove that the user has already been recently authenticated.
+
+Importantly, before sending a TGT, the KDC encrypts it using the password hash for a special account, the KRBTGT account. That password hash is shared among all the DCs in the Active Directory domain so that they can read the TGTs they receive as users request access to various resources.
+
+
+
+How to attack/abuse? 
+
+In a Golden Ticket attack, hackers bypass the KDC and create TGTs themselves to get access to various resources. To forge a TGT, hackers need four key pieces of information:
+
+* FQDN of the domain
+* SID of the domain
+* KRBTGT password hash
+* existing Username 
+
+
+
+
+What tools can be used?
+
+
+
+How to defend against?
+
+
+
+
