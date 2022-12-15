@@ -1,4 +1,4 @@
-What is the topic about?
+# What is the topic about?
 
 Kerberos Authentication protocol is used to authenticate user on the active directory. 
 
@@ -10,7 +10,7 @@ Importantly, before sending a TGT, the KDC encrypts it using the password hash f
 
 
 
-How to attack/abuse? 
+# How to attack/abuse? 
 
 In a Golden Ticket attack, hackers bypass the KDC and create TGTs themselves to get access to various resources. To forge a TGT, hackers need four key pieces of information:
 
@@ -22,12 +22,16 @@ In a Golden Ticket attack, hackers bypass the KDC and create TGTs themselves to 
 
 
 
-What tools can be used?
+# What tools can be used?
 
 
 
-How to defend against?
+# How to defend against?
+
+* Change the KRBTGT password regularly
+* look at the account which can access the KRBTGT password hash
 
 
+https://blog.quest.com/golden-ticket-attacks-how-they-work-and-how-to-defend-against-them/
 
 
