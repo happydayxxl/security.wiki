@@ -13,7 +13,7 @@
 # Give an authentic delivery
 
 - focus how to tell your story
-	- keep the gold thread
+	- follow the gold thread
 - use neutral body language
 - use every situation with different audience
 - practice makes perfect
