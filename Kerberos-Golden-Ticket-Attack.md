@@ -41,6 +41,7 @@ impacket, mimikatz, rebeus, metasploit, empire, kiwi
 * Change the KRBTGT password regularly [[HowTo](https://www.alitajran.com/krbtgt-password-reset/)]
 * look at the account which can access the KRBTGT password hash
 * logging active directory activities and create trigger for suspicious activity
+* Create a "honeypot" with a krbtgt user that have the password in the description, so you can log which user tries to login 
 
 ### Sources:
 https://blog.quest.com/golden-ticket-attacks-how-they-work-and-how-to-defend-against-them/
