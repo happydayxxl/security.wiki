@@ -19,9 +19,14 @@ In a Golden Ticket attack, hackers bypass the KDC and create TGTs themselves to 
 * KRBTGT password hash
 * existing Username 
 
+### Here is a example attack with Mimikatz:
+
+bla
+
+
+
 How a Golden Ticket Attack Works using Mimikatz
 https://youtu.be/v0xKYSkyI6Q
-
 
 [Guide](https://www.netwrix.com/how_golden_ticket_attack_works.html)
 
