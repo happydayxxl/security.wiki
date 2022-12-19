@@ -46,10 +46,15 @@ impacket, mimikatz, rebeus, metasploit, empire, kiwi
 * Create a honeypot, with a fake domain instance and with a krbtgt user that have the password in the description, so you can log which user tries to login 
 
 ### Sources:
-https://blog.quest.com/golden-ticket-attacks-how-they-work-and-how-to-defend-against-them/ 
-https://en.hackndo.com/kerberos-silver-golden-tickets/ 
-https://dmcxblue.gitbook.io/red-team-notes-2-0/red-team-techniques/credential-access/t1558-steal-or-forge-kerberos-tickets/golden-ticket/ 
+https://blog.quest.com/golden-ticket-attacks-how-they-work-and-how-to-defend-against-them/
+
+https://en.hackndo.com/kerberos-silver-golden-tickets/
+
+https://dmcxblue.gitbook.io/red-team-notes-2-0/red-team-techniques/credential-access/t1558-steal-or-forge-kerberos-tickets/golden-ticket/
+
 https://andreafortuna.org/2020/05/05/practical-approach-to-golden-ticket-attacks-five-useful-tools-one-technique/ 
+
+
 
 
 
