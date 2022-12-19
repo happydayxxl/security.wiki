@@ -73,6 +73,8 @@ impacket, mimikatz, rebeus, metasploit, empire, kiwi
 ### Videos:  
 
 How a Golden Ticket Attack Works using Mimikatz [[Youtube](https://youtu.be/v0xKYSkyI6Q)]  
+Detection Example QOMPLX Logging System [[Youtube](https://youtu.be/e_HGu2HmVkE)]  
+
 
 ### Sources:
 https://blog.quest.com/golden-ticket-attacks-how-they-work-and-how-to-defend-against-them/  
