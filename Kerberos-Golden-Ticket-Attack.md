@@ -57,10 +57,6 @@ OR
 
 Navigate to the default share 'C$' of the Domain Controller. With the golden ticket we are able to navigate to this location.  
 
-How a Golden Ticket Attack Works using Mimikatz  
-[[Youtube Video](https://youtu.be/v0xKYSkyI6Q)]
-
-
 
 # What tools can be used?
 
@@ -73,6 +69,10 @@ impacket, mimikatz, rebeus, metasploit, empire, kiwi
 * look at the account which can access the KRBTGT password hash
 * logging active directory activities and create trigger for suspicious activity
 * Create a honeypot, with a fake domain instance and with a krbtgt user that have the password in the description, so you can log which user tries to login 
+
+### Videos:  
+
+How a Golden Ticket Attack Works using Mimikatz [[Youtube](https://youtu.be/v0xKYSkyI6Q)]  
 
 ### Sources:
 https://blog.quest.com/golden-ticket-attacks-how-they-work-and-how-to-defend-against-them/  
