@@ -44,7 +44,9 @@ Importantly, before sending a TGT, the KDC encrypts it using the password hash f
 /id - the user RID, 500 is the id from the Domain Admin  
 /group - id of groups, 513,512,518,519,520 for the well-known Administators groups
 /user — The username to be impersonated  
-/ptt — Indicates that the forged ticket should be injected into the current session instead of being written to a file. You also can save the ticket .kirbi with /ticket to a given location
+/ptt — Indicates that the forged ticket should be injected into the current session instead of being written to a file.
+OR
+/ticket - save the golden ticket .kirbi to a given location
 
 ### 3. Use the forged Kerberos tickets:
 
