@@ -12,12 +12,14 @@ Importantly, before sending a TGT, the KDC encrypts it using the password hash f
 
 # How to attack/abuse? 
 
-**In a Golden Ticket attack, hackers bypass the KDC and create TGTs themselves to get access to various resources.** To forge a TGT, hackers need four key pieces of information:
+**In a Golden Ticket attack, hackers bypass the KDC and create TGTs themselves to get access to various resources.**  
+To forge a TGT, hackers need three key pieces of information:
 
 * FQDN of the domain
 * SID of the domain
 * KRBTGT password hash
-* existing Username with replication permissions (dcSync)
+
+For our scenario a existing Username with replication permissions (dcSync) to get the KRBTGT hash.
 
 ![AttackFlow](https://en.hackndo.com/assets/uploads/2019/02/goldenticket.png)
 
