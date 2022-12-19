@@ -47,12 +47,13 @@ Importantly, before sending a TGT, the KDC encrypts it using the password hash f
 
 3. Use the forged Kerberos tickets:
 
+`pushd \\domainController\C$`
 
+Navigate to the default share 'C$' of the Domain Controller. With the golden ticket we are able to navigate to this location.  
 
-How a Golden Ticket Attack Works using Mimikatz
-https://youtu.be/v0xKYSkyI6Q
+How a Golden Ticket Attack Works using Mimikatz  
+[[Youtube Video](https://youtu.be/v0xKYSkyI6Q)]
 
-[Guide](https://www.netwrix.com/how_golden_ticket_attack_works.html)
 
 
 # What tools can be used?
