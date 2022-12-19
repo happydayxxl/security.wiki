@@ -34,7 +34,7 @@ impacket,
 * look at the account which can access the KRBTGT password hash
 * logging active directory activities and create trigger for suspicious activity
 
-Sources:
+### Sources:
 https://blog.quest.com/golden-ticket-attacks-how-they-work-and-how-to-defend-against-them/
 https://en.hackndo.com/kerberos-silver-golden-tickets/
 https://dmcxblue.gitbook.io/red-team-notes-2-0/red-team-techniques/credential-access/t1558-steal-or-forge-kerberos-tickets/golden-ticket
