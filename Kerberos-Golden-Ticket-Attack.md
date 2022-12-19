@@ -30,7 +30,7 @@ impacket,
 
 # How to defend against?
 
-* Change the KRBTGT password regularly [[HowTo](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/ad-forest-recovery-resetting-the-krbtgt-password)]
+* Change the KRBTGT password regularly [[HowTo](https://www.alitajran.com/krbtgt-password-reset/)]
 * look at the account which can access the KRBTGT password hash
 * logging active directory activities and create trigger for suspicious activity
 
