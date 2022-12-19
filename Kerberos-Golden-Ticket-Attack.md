@@ -19,7 +19,7 @@ To forge a TGT, hackers need three key pieces of information:
 * SID of the domain
 * KRBTGT password hash
 
-For our scenario a existing Username with replication permissions (dcSync) to get the KRBTGT hash.
+For our scenario we got a existing Username with replication permissions (dcSync) to get the KRBTGT hash.
 
 ![AttackFlow](https://en.hackndo.com/assets/uploads/2019/02/goldenticket.png)
 
