@@ -21,12 +21,14 @@ In a Golden Ticket attack, hackers bypass the KDC and create TGTs themselves to 
 
 How a Golden Ticket Attack Works using Mimikatz
 https://youtu.be/v0xKYSkyI6Q
+
+
 [Guide](https://www.netwrix.com/how_golden_ticket_attack_works.html)
 
 
 # What tools can be used?
 
-impacket, 
+impacket, mimikatz, rebeus, metasploit, empire, kiwi
 
 
 # How to defend against?
