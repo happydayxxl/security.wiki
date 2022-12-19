@@ -21,6 +21,7 @@ In a Golden Ticket attack, hackers bypass the KDC and create TGTs themselves to 
 
 How a Golden Ticket Attack Works using Mimikatz
 https://youtu.be/v0xKYSkyI6Q
+[Guide](https://www.netwrix.com/how_golden_ticket_attack_works.html)
 
 
 # What tools can be used?
@@ -38,5 +39,7 @@ impacket,
 https://blog.quest.com/golden-ticket-attacks-how-they-work-and-how-to-defend-against-them/
 https://en.hackndo.com/kerberos-silver-golden-tickets/
 https://dmcxblue.gitbook.io/red-team-notes-2-0/red-team-techniques/credential-access/t1558-steal-or-forge-kerberos-tickets/golden-ticket
+https://andreafortuna.org/2020/05/05/practical-approach-to-golden-ticket-attacks-five-useful-tools-one-technique/
+
 
 
